@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-labelledby="title desc">
+  <title id="title">AURA Studio</title>
+  <desc id="desc">Monitor de estudio plateado con dos altavoces y anillos verdes</desc>
+  <defs>
+    <filter id="shadow" x="-30%" y="-60%" width="160%" height="240%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <linearGradient id="case" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6f6f5"/>
+      <stop offset=".4" stop-color="#cfcfcd"/>
+      <stop offset=".78" stop-color="#a4a4a2"/>
+      <stop offset="1" stop-color="#6c6c6a"/>
+    </linearGradient>
+    <linearGradient id="side" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".55"/>
+      <stop offset=".2" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset=".8" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".28"/>
+    </linearGradient>
+    <linearGradient id="front" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1e1f1d"/>
+      <stop offset="1" stop-color="#080908"/>
+    </linearGradient>
+    <radialGradient id="ring" cx=".4" cy=".32" r=".8">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".5" stop-color="#c8c8c5"/>
+      <stop offset="1" stop-color="#7e7e7b"/>
+    </radialGradient>
+    <radialGradient id="cone" cx=".42" cy=".34" r=".75">
+      <stop offset="0" stop-color="#333431"/>
+      <stop offset=".55" stop-color="#161715"/>
+      <stop offset="1" stop-color="#050605"/>
+    </radialGradient>
+    <radialGradient id="cap" cx=".35" cy=".3" r=".75">
+      <stop offset="0" stop-color="#4b4c48"/>
+      <stop offset=".6" stop-color="#181917"/>
+      <stop offset="1" stop-color="#060706"/>
+    </radialGradient>
+    <pattern id="punch" width="8" height="8" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1.6" fill="#fff" opacity=".07"/>
+    </pattern>
+  </defs>
+  <ellipse cx="388" cy="614" rx="292" ry="44" fill="#83817b" opacity=".34" filter="url(#shadow)"/>
+  <rect x="140" y="278" width="520" height="250" rx="54" fill="url(#case)"/>
+  <rect x="140" y="278" width="520" height="250" rx="54" fill="url(#side)"/>
+  <rect x="140" y="278" width="520" height="250" rx="54" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="2"/>
+  <rect x="168" y="306" width="464" height="194" rx="22" fill="url(#front)"/>
+  <rect x="168" y="306" width="464" height="194" rx="22" fill="url(#punch)"/>
+  <rect x="176" y="314" width="448" height="10" rx="5" fill="#fff" opacity=".13"/>
+  <g>
+    <circle cx="292" cy="403" r="84" fill="url(#ring)"/>
+    <circle cx="292" cy="403" r="72" fill="url(#cone)"/>
+    <circle cx="292" cy="403" r="72" fill="none" stroke="#000" stroke-opacity=".5" stroke-width="4"/>
+    <circle cx="292" cy="403" r="40" fill="none" stroke="#d4ff4f" stroke-width="5"/>
+    <circle cx="292" cy="403" r="40" fill="none" stroke="#d4ff4f" stroke-opacity=".35" stroke-width="13" filter="url(#shadow)"/>
+    <circle cx="292" cy="403" r="22" fill="url(#cap)"/>
+    <circle cx="286" cy="396" r="6" fill="#fff" opacity=".4"/>
+  </g>
+  <g>
+    <circle cx="512" cy="403" r="84" fill="url(#ring)"/>
+    <circle cx="512" cy="403" r="72" fill="url(#cone)"/>
+    <circle cx="512" cy="403" r="72" fill="none" stroke="#000" stroke-opacity=".5" stroke-width="4"/>
+    <circle cx="512" cy="403" r="40" fill="none" stroke="#d4ff4f" stroke-width="5"/>
+    <circle cx="512" cy="403" r="40" fill="none" stroke="#d4ff4f" stroke-opacity=".35" stroke-width="13" filter="url(#shadow)"/>
+    <circle cx="512" cy="403" r="22" fill="url(#cap)"/>
+    <circle cx="506" cy="396" r="6" fill="#fff" opacity=".4"/>
+  </g>
+  <circle cx="192" cy="324" r="7" fill="#d4ff4f"/>
+  <circle cx="192" cy="324" r="12" fill="#d4ff4f" opacity=".4" filter="url(#shadow)"/>
+  <circle cx="214" cy="324" r="5" fill="#55564f"/>
+  <rect x="208" y="528" width="56" height="16" rx="8" fill="#55554f"/>
+  <rect x="536" y="528" width="56" height="16" rx="8" fill="#55554f"/>
+</svg>

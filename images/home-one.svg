@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-labelledby="title desc">
+  <title id="title">AURA Home One</title>
+  <desc id="desc">Altavoz cilíndrico de tela gris con aro superior metálico y luz verde</desc>
+  <defs>
+    <filter id="shadow" x="-40%" y="-60%" width="180%" height="240%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+    <linearGradient id="body" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e4e2dc"/>
+      <stop offset=".22" stop-color="#d2d0c9"/>
+      <stop offset=".55" stop-color="#bcbab3"/>
+      <stop offset=".82" stop-color="#9a9892"/>
+      <stop offset="1" stop-color="#7c7a75"/>
+    </linearGradient>
+    <linearGradient id="top" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f4f3ef"/>
+      <stop offset=".45" stop-color="#c9c8c3"/>
+      <stop offset="1" stop-color="#85847f"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".5" stop-color="#bcbcb8"/>
+      <stop offset="1" stop-color="#6d6d69"/>
+    </linearGradient>
+    <pattern id="weave" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="none"/>
+      <path d="M0 5h10M5 0v10" stroke="#000" stroke-opacity=".05" stroke-width="1.4"/>
+    </pattern>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#d4ff4f" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#d4ff4f" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="bodyClip">
+      <path d="M228 300v270c0 42 77 76 172 76s172-34 172-76V300Z"/>
+    </clipPath>
+  </defs>
+  <ellipse cx="392" cy="642" rx="272" ry="52" fill="#8f8d86" opacity=".32" filter="url(#shadow)"/>
+  <path d="M228 300v270c0 42 77 76 172 76s172-34 172-76V300Z" fill="url(#body)"/>
+  <g clip-path="url(#bodyClip)">
+    <rect x="228" y="270" width="344" height="400" fill="url(#weave)"/>
+    <rect x="252" y="300" width="16" height="290" fill="#fff" opacity=".28"/>
+    <rect x="540" y="300" width="22" height="290" fill="#000" opacity=".16"/>
+    <ellipse cx="400" cy="648" rx="180" ry="56" fill="#000" opacity=".18"/>
+  </g>
+  <ellipse cx="400" cy="300" rx="172" ry="50" fill="url(#rim)"/>
+  <ellipse cx="400" cy="298" rx="156" ry="42" fill="url(#top)"/>
+  <ellipse cx="400" cy="298" rx="126" ry="31" fill="#1e1f1c"/>
+  <ellipse cx="400" cy="298" rx="126" ry="31" fill="url(#weave)" opacity=".7"/>
+  <ellipse cx="400" cy="298" rx="82" ry="20" fill="none" stroke="#d4ff4f" stroke-width="5"/>
+  <ellipse cx="400" cy="298" rx="82" ry="20" fill="none" stroke="#d4ff4f" stroke-opacity=".45" stroke-width="14" filter="url(#shadow)"/>
+  <circle cx="400" cy="298" r="14" fill="#d4ff4f"/>
+  <rect x="330" y="430" width="13" height="66" rx="6.5" fill="#d4ff4f"/>
+  <rect x="330" y="430" width="13" height="66" rx="6.5" fill="none" stroke="#d4ff4f" stroke-opacity=".5" stroke-width="10" filter="url(#shadow)"/>
+  <ellipse cx="400" cy="592" rx="170" ry="34" fill="none" stroke="#000" stroke-opacity=".14" stroke-width="2"/>
+</svg>

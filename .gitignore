@@ -1,0 +1,16 @@
+# Sistema operativo y editores
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.swp
+*~
+
+# Entornos y dependencias
+node_modules/
+.vscode/
+.idea/
+
+# Registros y temporales
+*.log
+*.tmp
+_audit/

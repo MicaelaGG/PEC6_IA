@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-labelledby="title desc">
+  <title id="title">AURA Studio Pro</title>
+  <desc id="desc">Monitor de estudio profesional de cuerpo oscuro con tres transductores y tweeter central verde</desc>
+  <defs>
+    <filter id="shadow" x="-30%" y="-60%" width="160%" height="240%">
+      <feGaussianBlur stdDeviation="15"/>
+    </filter>
+    <linearGradient id="case" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5c5d5a"/>
+      <stop offset=".35" stop-color="#3b3c39"/>
+      <stop offset=".75" stop-color="#252623"/>
+      <stop offset="1" stop-color="#131412"/>
+    </linearGradient>
+    <linearGradient id="side" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity=".3"/>
+      <stop offset=".18" stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".82" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".4"/>
+    </linearGradient>
+    <linearGradient id="front" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#161715"/>
+      <stop offset="1" stop-color="#050605"/>
+    </linearGradient>
+    <radialGradient id="ring" cx=".4" cy=".3" r=".8">
+      <stop offset="0" stop-color="#d9d9d6"/>
+      <stop offset=".45" stop-color="#8a8a87"/>
+      <stop offset="1" stop-color="#3e3f3c"/>
+    </radialGradient>
+    <radialGradient id="cone" cx=".42" cy=".34" r=".75">
+      <stop offset="0" stop-color="#363733"/>
+      <stop offset=".5" stop-color="#171816"/>
+      <stop offset="1" stop-color="#040504"/>
+    </radialGradient>
+    <radialGradient id="cap" cx=".35" cy=".3" r=".75">
+      <stop offset="0" stop-color="#51524e"/>
+      <stop offset=".6" stop-color="#1b1c1a"/>
+      <stop offset="1" stop-color="#060706"/>
+    </radialGradient>
+    <linearGradient id="horn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b2c29"/>
+      <stop offset="1" stop-color="#0b0c0a"/>
+    </linearGradient>
+    <pattern id="punch" width="8" height="8" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1.6" fill="#fff" opacity=".06"/>
+    </pattern>
+  </defs>
+  <ellipse cx="388" cy="620" rx="312" ry="46" fill="#6d6b66" opacity=".38" filter="url(#shadow)"/>
+  <rect x="96" y="268" width="608" height="274" rx="58" fill="url(#case)"/>
+  <rect x="96" y="268" width="608" height="274" rx="58" fill="url(#side)"/>
+  <rect x="96" y="268" width="608" height="274" rx="58" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="2"/>
+  <rect x="124" y="296" width="552" height="218" rx="26" fill="url(#front)"/>
+  <rect x="124" y="296" width="552" height="218" rx="26" fill="url(#punch)"/>
+  <rect x="136" y="306" width="528" height="9" rx="4.5" fill="#fff" opacity=".12"/>
+  <g>
+    <circle cx="234" cy="405" r="82" fill="url(#ring)"/>
+    <circle cx="234" cy="405" r="70" fill="url(#cone)"/>
+    <circle cx="234" cy="405" r="70" fill="none" stroke="#000" stroke-opacity=".55" stroke-width="4"/>
+    <circle cx="234" cy="405" r="40" fill="none" stroke="#d4ff4f" stroke-width="4.5"/>
+    <circle cx="234" cy="405" r="40" fill="none" stroke="#d4ff4f" stroke-opacity=".3" stroke-width="12" filter="url(#shadow)"/>
+    <circle cx="234" cy="405" r="24" fill="url(#cap)"/>
+    <circle cx="228" cy="398" r="6" fill="#fff" opacity=".38"/>
+  </g>
+  <g>
+    <circle cx="566" cy="405" r="82" fill="url(#ring)"/>
+    <circle cx="566" cy="405" r="70" fill="url(#cone)"/>
+    <circle cx="566" cy="405" r="70" fill="none" stroke="#000" stroke-opacity=".55" stroke-width="4"/>
+    <circle cx="566" cy="405" r="40" fill="none" stroke="#d4ff4f" stroke-width="4.5"/>
+    <circle cx="566" cy="405" r="40" fill="none" stroke="#d4ff4f" stroke-opacity=".3" stroke-width="12" filter="url(#shadow)"/>
+    <circle cx="566" cy="405" r="24" fill="url(#cap)"/>
+    <circle cx="560" cy="398" r="6" fill="#fff" opacity=".38"/>
+  </g>
+  <g>
+    <circle cx="400" cy="405" r="64" fill="url(#ring)"/>
+    <circle cx="400" cy="405" r="52" fill="url(#horn)"/>
+    <circle cx="400" cy="405" r="52" fill="none" stroke="#000" stroke-opacity=".55" stroke-width="3"/>
+    <circle cx="400" cy="405" r="31" fill="url(#cone)"/>
+    <circle cx="400" cy="405" r="31" fill="none" stroke="#d4ff4f" stroke-width="5"/>
+    <circle cx="400" cy="405" r="31" fill="none" stroke="#d4ff4f" stroke-opacity=".4" stroke-width="12" filter="url(#shadow)"/>
+    <circle cx="400" cy="405" r="13" fill="#d4ff4f"/>
+  </g>
+  <rect x="150" y="312" width="8" height="52" rx="4" fill="#fff" opacity=".18"/>
+  <circle cx="150" cy="322" r="7" fill="#d4ff4f"/>
+  <circle cx="150" cy="322" r="12" fill="#d4ff4f" opacity=".4" filter="url(#shadow)"/>
+  <rect x="160" y="542" width="60" height="17" rx="8.5" fill="#2b2c29"/>
+  <rect x="580" y="542" width="60" height="17" rx="8.5" fill="#2b2c29"/>
+  <rect x="346" y="556" width="108" height="14" rx="7" fill="#1c1d1b"/>
+</svg>
